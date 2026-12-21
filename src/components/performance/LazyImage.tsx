@@ -11,7 +11,7 @@ interface LazyImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
 const LazyImage: React.FC<LazyImageProps> = ({
   src,
   alt,
-  fallback = '/placeholder.svg',
+  fallback = import.meta.env.BASE_URL + 'placeholder.svg',
   className = '',
   ...props
 }) => {

@@ -53,7 +53,7 @@ const App = () => {
       <ErrorBoundary>
         <QueryClientProvider client={queryClient}>
           <TooltipProvider>
-            <BrowserRouter>
+            <BrowserRouter basename={import.meta.env.BASE_URL}>
               <AuthProvider>
                 <UserActivityTracker />
                 <Suspense fallback={<LoadingScreen message="Chargement de l'application..." />}>

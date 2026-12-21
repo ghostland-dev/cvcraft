@@ -2,6 +2,12 @@
 
 Professional CV builder with templates and PDF export.
 
+**[Open the live demo](https://ghostland-dev.github.io/cvcraft/)**
+
+![Screenshot of CVCraft](docs/screenshot.png)
+
+The interface is in French.
+
 ## Features
 
 - Supabase authentication
@@ -9,7 +15,7 @@ Professional CV builder with templates and PDF export.
 - PDF export (jsPDF, html2canvas)
 - SEO with react-helmet-async
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -21,7 +27,7 @@ Professional CV builder with templates and PDF export.
 - Supabase
 - jsPDF
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/cvcraft.git
@@ -36,15 +42,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fcvcraft)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
